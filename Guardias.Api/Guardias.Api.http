@@ -1,6 +1,0 @@
-@Guardias.Api_HostAddress = http://localhost:5101
-
-GET {{Guardias.Api_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
