@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Guardias.Mobile.Pages.RecorridoPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#050816"
+    NavigationPage.HasNavigationBar="False">
+
+    <Grid>
+        <Image
+    Source="background.png"
+    Aspect="AspectFill"
+    Opacity="0.45" />
+
+        <BoxView
+    Color="#050816"
+    Opacity="0.55" />
+
+        <Ellipse
+            WidthRequest="430"
+            HeightRequest="430"
+            Fill="#22C55E"
+            Opacity="0.18"
+            HorizontalOptions="Start"
+            VerticalOptions="Start"
+            TranslationX="-180"
+            TranslationY="-190" />
+
+        <Ellipse
+            WidthRequest="360"
+            HeightRequest="360"
+            Fill="#2563EB"
+            Opacity="0.20"
+            HorizontalOptions="End"
+            VerticalOptions="End"
+            TranslationX="130"
+            TranslationY="120" />
+
+        <ScrollView>
+            <Grid Padding="24" MinimumHeightRequest="720">
+
+                <VerticalStackLayout
+                    x:Name="MainContent"
+                    Spacing="24"
+                    VerticalOptions="Center"
+                    Opacity="0"
+                    TranslationY="30">
+
+                    <Label
+                        Text="Recorrido en curso"
+                        FontSize="32"
+                        FontAttributes="Bold"
+                        TextColor="White"
+                        HorizontalOptions="Center"
+                        HorizontalTextAlignment="Center" />
+
+                    <Label
+                        Text="Control de ronda activo"
+                        FontSize="17"
+                        TextColor="#A7B3CC"
+                        HorizontalOptions="Center" />
+
+                    <Frame
+                        BackgroundColor="#111A33"
+                        BorderColor="#26365F"
+                        CornerRadius="28"
+                        Padding="28"
+                        HasShadow="True"
+                        MaximumWidthRequest="520">
+
+                        <VerticalStackLayout Spacing="22">
+
+                            <Label
+                                Text="Tiempo transcurrido"
+                                FontSize="16"
+                                TextColor="#A7B3CC"
+                                HorizontalOptions="Center" />
+
+                            <Label
+                                x:Name="TimerLabel"
+                                Text="00:00:00"
+                                FontSize="46"
+                                FontAttributes="Bold"
+                                TextColor="White"
+                                HorizontalOptions="Center" />
+
+                            <Button
+                                x:Name="ScanButton"
+                                Text="Escanear ubicación"
+                                HeightRequest="70"
+                                CornerRadius="22"
+                                FontSize="20"
+                                FontAttributes="Bold"
+                                BackgroundColor="#2563EB"
+                                TextColor="White"
+                                Clicked="ScanButton_Clicked" />
+
+                            <Label
+                                x:Name="StatusLabel"
+                                Text="Esperando primer escaneo..."
+                                FontSize="15"
+                                TextColor="#8EA0C8"
+                                HorizontalTextAlignment="Center" />
+
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Button
+    Text="Terminar recorrido"
+    HeightRequest="60"
+    CornerRadius="18"
+    FontAttributes="Bold"
+    FontSize="18"
+    BackgroundColor="#DC2626"
+    TextColor="White"
+    Clicked="FinishButton_Clicked"
+    MaximumWidthRequest="520" />
+
+                    <Button
+    Text="Volver al panel"
+    HeightRequest="52"
+    CornerRadius="16"
+    FontAttributes="Bold"
+    BackgroundColor="#1F2937"
+    TextColor="White"
+    Clicked="BackButton_Clicked"
+    MaximumWidthRequest="520" />
+
+                </VerticalStackLayout>
+            </Grid>
+        </ScrollView>
+    </Grid>
+</ContentPage>

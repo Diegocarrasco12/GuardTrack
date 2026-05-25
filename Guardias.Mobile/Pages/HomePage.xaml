@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Guardias.Mobile.Pages.HomePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#050816"
+    NavigationPage.HasNavigationBar="False">
+
+    <Grid>
+        <Image
+    Source="background.png"
+    Aspect="AspectFill"
+    Opacity="0.45" />
+
+        <BoxView
+    Color="#050816"
+    Opacity="0.55" />
+        <Grid
+    x:Name="ElectricLine"
+    HeightRequest="18"
+    Opacity="0"
+    VerticalOptions="Start"
+    TranslationY="-40"
+    InputTransparent="True">
+
+            <BoxView
+        HeightRequest="3"
+        BackgroundColor="#86EFAC"
+        Opacity="1"
+        VerticalOptions="Center" />
+
+            <BoxView
+        HeightRequest="10"
+        BackgroundColor="#22C55E"
+        Opacity="0.35"
+        VerticalOptions="Center" />
+
+            <BoxView
+        HeightRequest="18"
+        BackgroundColor="#4ADE80"
+        Opacity="0.16"
+        VerticalOptions="Center" />
+
+        </Grid>
+
+        <Ellipse
+            WidthRequest="420"
+            HeightRequest="420"
+            Fill="#1D4ED8"
+            Opacity="0.22"
+            HorizontalOptions="Start"
+            VerticalOptions="Start"
+            TranslationX="-160"
+            TranslationY="-180" />
+
+        <Ellipse
+            WidthRequest="360"
+            HeightRequest="360"
+            Fill="#7C3AED"
+            Opacity="0.22"
+            HorizontalOptions="End"
+            VerticalOptions="End"
+            TranslationX="120"
+            TranslationY="120" />
+
+        <ScrollView>
+            <Grid Padding="24" MinimumHeightRequest="720">
+
+                <VerticalStackLayout
+                    x:Name="MainContent"
+                    Spacing="22"
+                    VerticalOptions="Center"
+                    Opacity="0"
+                    TranslationY="30">
+
+                    <Grid
+                        HorizontalOptions="Center"
+                        ColumnDefinitions="*,*"
+                        ColumnSpacing="14"
+                        MaximumWidthRequest="340">
+
+                        <Frame
+                            Grid.Column="0"
+                            HeightRequest="78"
+                            Padding="8"
+                            CornerRadius="16"
+                            BackgroundColor="White"
+                            BorderColor="#334155"
+                            HasShadow="True">
+
+                            <Image Source="innpack_logo.png" Aspect="AspectFit" />
+                        </Frame>
+
+                        <Frame
+                            Grid.Column="1"
+                            HeightRequest="78"
+                            Padding="8"
+                            CornerRadius="16"
+                            BackgroundColor="White"
+                            BorderColor="#334155"
+                            HasShadow="True">
+
+                            <Image Source="faret_logo.png" Aspect="AspectFit" />
+                        </Frame>
+                    </Grid>
+
+                    <Label
+                        Text="Panel principal"
+                        FontSize="18"
+                        TextColor="#A7B3CC"
+                        HorizontalOptions="Center" />
+
+                    <Frame
+                        BackgroundColor="#111A33"
+                        BorderColor="#26365F"
+                        CornerRadius="24"
+                        Padding="24"
+                        HasShadow="True"
+                        MaximumWidthRequest="520">
+
+                        <VerticalStackLayout Spacing="18">
+
+                            <Label
+                                Text="Bienvenido"
+                                FontSize="28"
+                                FontAttributes="Bold"
+                                TextColor="White" />
+
+                            <Label
+                                x:Name="WelcomeLabel"
+                                FontSize="18"
+                                TextColor="#D8E3FF" />
+
+                            <Button
+                                x:Name="StartRouteButton"
+                                Text="Iniciar recorrido"
+                                HeightRequest="64"
+                                CornerRadius="18"
+                                FontSize="18"
+                                FontAttributes="Bold"
+                                BackgroundColor="#22C55E"
+                                TextColor="White"
+                                Clicked="StartRouteButton_Clicked" />
+
+                        </VerticalStackLayout>
+                    </Frame>
+
+                    <Button
+                        x:Name="LogoutButton"
+                        Text="Cerrar sesión"
+                        HeightRequest="54"
+                        CornerRadius="16"
+                        FontAttributes="Bold"
+                        BackgroundColor="#EF4444"
+                        TextColor="White"
+                        Clicked="LogoutButton_Clicked"
+                        MaximumWidthRequest="520" />
+
+                </VerticalStackLayout>
+            </Grid>
+        </ScrollView>
+    </Grid>
+</ContentPage>

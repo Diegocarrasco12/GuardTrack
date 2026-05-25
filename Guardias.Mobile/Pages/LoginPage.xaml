@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Guardias.Mobile.Pages.LoginPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    BackgroundColor="#050816"
+    NavigationPage.HasNavigationBar="False">
+
+    <Grid>
+
+        <Image
+    Source="background.png"
+    Aspect="AspectFill"
+    Opacity="0.45" />
+
+        <BoxView
+    Color="#050816"
+    Opacity="0.55" />
+        <Grid
+    x:Name="ElectricLine"
+    HeightRequest="18"
+    Opacity="0"
+    VerticalOptions="Start"
+    TranslationY="-40"
+    InputTransparent="True">
+
+            <BoxView
+        HeightRequest="3"
+        BackgroundColor="#67E8F9"
+        Opacity="1"
+        VerticalOptions="Center" />
+
+            <BoxView
+        HeightRequest="10"
+        BackgroundColor="#22D3EE"
+        Opacity="0.35"
+        VerticalOptions="Center" />
+
+            <BoxView
+        HeightRequest="18"
+        BackgroundColor="#38BDF8"
+        Opacity="0.16"
+        VerticalOptions="Center" />
+
+        </Grid>
+
+        <Ellipse
+            x:Name="GlowTop"
+            WidthRequest="520"
+            HeightRequest="520"
+            Fill="#2563EB"
+            Opacity="0.24"
+            HorizontalOptions="Start"
+            VerticalOptions="Start"
+            TranslationX="-220"
+            TranslationY="-240" />
+
+        <Ellipse
+            x:Name="GlowBottom"
+            WidthRequest="420"
+            HeightRequest="420"
+            Fill="#9333EA"
+            Opacity="0.26"
+            HorizontalOptions="End"
+            VerticalOptions="End"
+            TranslationX="150"
+            TranslationY="140" />
+
+        <ScrollView>
+            <Grid Padding="24" MinimumHeightRequest="720">
+
+                <VerticalStackLayout
+                    x:Name="LoginContent"
+                    Spacing="22"
+                    VerticalOptions="Center"
+                    Opacity="0"
+                    TranslationY="35">
+
+                    <VerticalStackLayout Spacing="14">
+
+                        <Grid
+                            HorizontalOptions="Center"
+                            ColumnDefinitions="*,*"
+                            ColumnSpacing="14"
+                            MaximumWidthRequest="340">
+
+                            <Frame
+                                Grid.Column="0"
+                                HeightRequest="78"
+                                Padding="8"
+                                CornerRadius="16"
+                                BackgroundColor="White"
+                                BorderColor="#334155"
+                                HasShadow="True">
+
+                                <Image
+                                    Source="innpack_logo.png"
+                                    Aspect="AspectFit" />
+
+                            </Frame>
+
+                            <Frame
+                                Grid.Column="1"
+                                HeightRequest="78"
+                                Padding="8"
+                                CornerRadius="16"
+                                BackgroundColor="White"
+                                BorderColor="#334155"
+                                HasShadow="True">
+
+                                <Image
+                                    Source="faret_logo.png"
+                                    Aspect="AspectFit" />
+
+                            </Frame>
+
+                        </Grid>
+
+                        <Label
+                            Text="Control Rondas Faret / Innpack"
+                            FontSize="16"
+                            TextColor="#A7B3CC"
+                            HorizontalOptions="Center"
+                            HorizontalTextAlignment="Center" />
+
+                    </VerticalStackLayout>
+
+                    <Frame
+                        BackgroundColor="#10182D"
+                        BorderColor="#26365F"
+                        CornerRadius="26"
+                        Padding="22"
+                        HasShadow="True"
+                        MaximumWidthRequest="520">
+
+                        <VerticalStackLayout Spacing="16">
+
+                            <Label
+                                Text="Iniciar sesión"
+                                FontSize="26"
+                                FontAttributes="Bold"
+                                TextColor="White" />
+
+                            <Entry
+                                x:Name="UsernameEntry"
+                                Placeholder="Usuario"
+                                PlaceholderColor="#7E8BA8"
+                                TextColor="White"
+                                BackgroundColor="#1A243A"
+                                HeightRequest="52" />
+
+                            <Entry
+                                x:Name="PasswordEntry"
+                                Placeholder="Contraseña"
+                                PlaceholderColor="#7E8BA8"
+                                TextColor="White"
+                                BackgroundColor="#1A243A"
+                                HeightRequest="52"
+                                IsPassword="True" />
+
+                            <Button
+                                x:Name="LoginButton"
+                                Text="Ingresar"
+                                HeightRequest="54"
+                                CornerRadius="16"
+                                FontAttributes="Bold"
+                                BackgroundColor="#2563EB"
+                                TextColor="White"
+                                Clicked="OnLoginClicked" />
+
+                            <ActivityIndicator
+                                x:Name="LoadingIndicator"
+                                IsVisible="False"
+                                IsRunning="False"
+                                Color="#60A5FA"
+                                HorizontalOptions="Center" />
+
+                            <Label
+                                x:Name="MessageLabel"
+                                TextColor="#F87171"
+                                FontSize="14"
+                                HorizontalTextAlignment="Center" />
+
+                        </VerticalStackLayout>
+
+                    </Frame>
+
+                </VerticalStackLayout>
+
+            </Grid>
+        </ScrollView>
+
+    </Grid>
+
+</ContentPage>
